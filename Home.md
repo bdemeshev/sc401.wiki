@@ -3,7 +3,7 @@ Welcome to the sc401 wiki!
 Крупные материалы
 -----------------
 * [Учебник](https://github.com/bdemeshev/sc401/raw/master/sc_book/sc_skelet_utf8.pdf) (черновик)
-* Прототип [задачника](https://github.com/bdemeshev/sc401/blob/master/sc_pset/sc_problems_main.pdf)
+* Прототип [задачника](https://github.com/bdemeshev/sc401/raw/master/sc_pset/sc_problems_main.pdf)
 
 
 Мелкие материалы
