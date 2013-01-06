@@ -17,3 +17,4 @@ Welcome to the sc401 wiki!
 * Robert Ash
 * Ivan Wilde, [Stochastic calculus](http://homepage.ntlworld.com/ivan.wilde/notes/sa/index.html)
 * Ivan Wilde, [Measure and probability](http://homepage.ntlworld.com/ivan.wilde/notes/mip/index.html)
+* Silke Göbel, [The mathematician Wolfgang Doeblin](http://www.zentralblatt-math.org/year-of-mathematics/yom-11.pdf), краткая история о первооткрывателе формулы Ито
