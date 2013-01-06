@@ -9,6 +9,7 @@ Welcome to the sc401 wiki!
 Мелкие материалы
 ----------------
 * Теорема Дуба [об остановке мартингала](https://github.com/bdemeshev/sc401/raw/master/stop_theorem/stop_theorem_main.pdf)
+* Подборка [экзаменов миэф](https://github.com/bdemeshev/sc401/raw/master/matek2_collect/matek2_collection.pdf)
 
 
 Ссылки
