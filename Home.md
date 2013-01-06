@@ -15,4 +15,5 @@ Welcome to the sc401 wiki!
 Ссылки
 ------
 * Robert Ash
-* King's
+* Ivan Wilde, [Stochastic calculus](http://homepage.ntlworld.com/ivan.wilde/notes/sa/index.html)
+* Ivan Wilde, [Measure and probability](http://homepage.ntlworld.com/ivan.wilde/notes/mip/index.html)
