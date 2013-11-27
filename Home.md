@@ -4,7 +4,7 @@ Welcome to the sc401 wiki!
 -----------------
 * [Учебник](https://github.com/bdemeshev/sc401/raw/master/sc_book/sc_skelet_utf8.pdf) (черновик)
 * Прототип [задачника](https://github.com/bdemeshev/sc401/raw/master/sc_pset/sc_problems_main.pdf)
-* [Видео-запись](http://www.youtube.com/playlist?list=PL1poMUvVlAqeZOvhE75ViZPKnCTmWLRxf) лекций Димы Борзых
+* [Видео-запись](http://www.youtube.com/playlist?list=PL1poMUvVlAqeZOvhE75ViZPKnCTmWLRxf) лекций Димы Борзых для 2 курса бакалавриата
 
 
 Мелкие материалы
