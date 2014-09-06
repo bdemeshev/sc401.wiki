@@ -15,6 +15,7 @@ Welcome to the sc401 wiki!
 
 Ссылки
 ------
+* Gary Schurman, [Applied Business Economics Classroom](http://www.appliedbusinesseconomics.com/webClassroom.htm) Несколько доказательств формулы Блэка-Шоулса и много других вкусностей
 * Robert Ash, [Probability and Measure Theory](http://www.lce.esalq.usp.br/arquivos/aulas/2011/LCE5866/ebooksclub.org__Probability__amp__Measure_Theory__Second_Edition.pdf)
 * Ivan Wilde, [Stochastic calculus](http://homepage.ntlworld.com/ivan.wilde/notes/sa/index.html)
 * Ivan Wilde, [Measure and probability](http://homepage.ntlworld.com/ivan.wilde/notes/mip/index.html)
