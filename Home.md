@@ -21,6 +21,8 @@ Welcome to the sc401 wiki!
 * Ivan Wilde, [Measure and probability](http://homepage.ntlworld.com/ivan.wilde/notes/mip/index.html)
 * Silke Göbel, [The mathematician Wolfgang Doeblin](http://www.zentralblatt-math.org/year-of-mathematics/yom-11.pdf), краткая история о первооткрывателе формулы Ито
 * Joe Chang, [Stochastic processes](http://www.stat.yale.edu/~jtc5/251/stochastic-processes.pdf) 
+* James Norris, [Markov Chains](http://www.statslab.cam.ac.uk/~rrw1/markov/M.pdf) --- короткий вменяемый текст по марковским цепям. Есть красивейшие штучки, но и занудства в начале хватает :)
+
 
 Книжки:
 -------
