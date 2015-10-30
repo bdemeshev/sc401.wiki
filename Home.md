@@ -20,8 +20,14 @@ Welcome to the sc401 wiki!
 * Ivan Wilde, [Stochastic calculus](http://homepage.ntlworld.com/ivan.wilde/notes/sa/index.html)
 * Ivan Wilde, [Measure and probability](http://homepage.ntlworld.com/ivan.wilde/notes/mip/index.html)
 * Silke Göbel, [The mathematician Wolfgang Doeblin](http://www.zentralblatt-math.org/year-of-mathematics/yom-11.pdf), краткая история о первооткрывателе формулы Ито
-* Joe Chang, [Stochastic processes](http://www.stat.yale.edu/~jtc5/251/stochastic-processes.pdf) 
+* Joe Chang, [Stochastic processes](http://www.stat.yale.edu/~jtc5/251/stochastic-processes.pdf)
+
+Кто такой Марков и почему он размахивает цепями? 
 * James Norris, [Markov Chains](http://www.statslab.cam.ac.uk/~rrw1/markov/M.pdf) --- короткий вменяемый текст по марковским цепям. Есть красивейшие штучки, но и занудства в начале хватает :)
+* Шесть [видеолекций на lektorium.tv](https://www.lektorium.tv/course/22882) и [заметки к ним](http://www.win.tue.nl/~jkomjath/SPBlecturenotes.pdf)
+* Yuval Peres, [Markov chains and mixing times](http://www.cs.cmu.edu/~15859n/RelatedWork/MarkovChains-MixingTimes.pdf)
+* [ams](http://www.ams.org/bookstore/pspdf/mbk-58-prev.pdf)
+
 
 
 Книжки:
