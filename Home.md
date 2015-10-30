@@ -27,7 +27,7 @@ Welcome to the sc401 wiki!
 * Шесть [видеолекций на lektorium.tv](https://www.lektorium.tv/course/22882) и [заметки к ним](http://www.win.tue.nl/~jkomjath/SPBlecturenotes.pdf)
 * Yuval Peres, [Markov chains and mixing times](http://www.cs.cmu.edu/~15859n/RelatedWork/MarkovChains-MixingTimes.pdf)
 * [ams](http://www.ams.org/bookstore/pspdf/mbk-58-prev.pdf)
-* Gill, [tutorial](http://www4.stat.ncsu.edu/~sghosh/TEACHING/st790/lectures/GillMCMC.pdf)
+* Jeff Gill, [Primer on MCMC](http://www4.stat.ncsu.edu/~sghosh/TEACHING/st790/lectures/GillMCMC.pdf)
 
 
 
