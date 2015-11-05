@@ -37,5 +37,5 @@ Welcome to the sc401 wiki!
 * Michael Steele, Stochastic calculus and financial applications
 * Steven Shreve, Stochastic Calculus for Finance I, II
 
-
+-------
 Созданные мной для данного курса материалы распространяются по лицензии [Creative Commons Attribution-NonCommercial-ShareAlike](http://creativecommons.org/licenses/by-nc-sa/3.0/deed.ru)
