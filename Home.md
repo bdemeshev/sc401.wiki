@@ -13,6 +13,16 @@ Welcome to the sc401 wiki!
 * Подборка [экзаменов миэф](https://github.com/bdemeshev/sc401/raw/master/matek2_collect/matek2_collection.pdf)
 
 
+Курс в банковском институте
+---------------------------
+* Зачёт [2014](https://github.com/bdemeshev/sc401/raw/master/binst_2014/zachet_14/zach_14.pdf)
+* Заметки-2014 от [Ассель](https://github.com/bdemeshev/sc401/raw/master/binst_2014/binst_sc_assel_notes.pdf)
+и [Полины](https://github.com/bdemeshev/sc401/raw/master/binst_2014/binst_sc_polina_notes.pdf)
+* Скрипты 2014: [условное ожидание](https://github.com/bdemeshev/sc401/blob/master/binst_2014/binst_2014_01_25_cond_exp.R), [винеровский процесс](https://github.com/bdemeshev/sc401/raw/master/binst_2014/binst_2014_3_wiener_ito.R), [оценка опциона](https://github.com/bdemeshev/sc401/raw/master/binst_2014/binst_2014_option_price.R)
+* Зачёт [2015](https://github.com/bdemeshev/sc401/raw/master/binst_2015/zachet_15.pdf)
+* 2016: Оценивание опциона с [помощью симуляций в R]()
+
+
 Ссылки
 ------
 * Gary Schurman, [Applied Business Economics Classroom](http://www.appliedbusinesseconomics.com/webClassroom.htm) Несколько доказательств формулы Блэка-Шоулса и много других вкусностей
