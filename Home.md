@@ -20,7 +20,7 @@ Welcome to the sc401 wiki!
 и [Полины](https://github.com/bdemeshev/sc401/raw/master/binst_2014/binst_sc_polina_notes.pdf)
 * Скрипты 2014: [условное ожидание](https://github.com/bdemeshev/sc401/blob/master/binst_2014/binst_2014_01_25_cond_exp.R), [винеровский процесс](https://github.com/bdemeshev/sc401/raw/master/binst_2014/binst_2014_3_wiener_ito.R), [оценка опциона](https://github.com/bdemeshev/sc401/raw/master/binst_2014/binst_2014_option_price.R)
 * Зачёт [2015](https://github.com/bdemeshev/sc401/raw/master/binst_2015/zachet_15.pdf)
-* 2016: Оценивание опциона с [помощью симуляций в R]()
+* 2016: Оценивание опциона с [помощью симуляций в R](https://github.com/bdemeshev/sc401/raw/master/binst_2016/sem_01.R)
 
 
 Ссылки
